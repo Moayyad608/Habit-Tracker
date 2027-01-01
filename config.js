@@ -1,7 +1,6 @@
-// Paste the values from Firebase console > Project settings > Your apps > Web app
 window.CONFIG={
-  apiKey:'',
-  authDomain:'',
-  projectId:'',
-  appId:''
+  apiKey:'AIzaSyCd-sLpav31mANvEcWNlG56fJMEENR1dRA',
+  authDomain:'habit-tracker-1530e.firebaseapp.com',
+  projectId:'habit-tracker-1530e',
+  appId:'1:876218883493:web:1fa524f907bc392d161c4c'
 };

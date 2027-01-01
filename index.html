@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Habit tracker</title>
+<link rel="stylesheet" href="style.css"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#14161F"></head><body>
+<div id="auth"></div><div id="app"></div>
+<div class="card" id="data" hidden style="margin-top:16px"><h2>Data · البيانات</h2><div class="row" style="flex-wrap:wrap"><button id="bj">Backup JSON · نسخة احتياطية</button><button id="bc">Export CSV · تصدير</button><label>Restore JSON or import Excel · استعادة / استيراد <input type="file" id="file" accept=".json,.xlsx"></label></div></div>
+<script src="vendor/firebase-app-compat.js"></script><script src="vendor/firebase-auth-compat.js"></script><script src="vendor/firebase-firestore-compat.js"></script>
+<script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+<script src="config.js"></script><script src="app.js"></script><script src="io.js"></script><script src="sync.js"></script></body></html>
